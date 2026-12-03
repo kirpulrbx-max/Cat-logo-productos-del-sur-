@@ -147,6 +147,7 @@ window.PRODUCTOS = [{"id":"F-0060","n":"Bombillo LED Amanerluz 50W","c":"","cat"
 {"id":"G-0001","n":"Bombillo LED recargable de emergencia Amanerluz 18W","c":"REA18W","cat":"Recargables","sub":"Bombillos","img":"img/G-0001.jpg","p":"Se vende por paquete","u":["Paquete","Bulto"]},
 {"id":"F-0028","n":"Reflector Exceluz recargable 20W","c":"","cat":"Recargables","img":"img/F-0028.jpg","sub":"Reflectores"},
 {"id":"F-0029","n":"Reflector Exceluz recargable 30W","c":"","cat":"Recargables","img":"img/F-0028.jpg","sub":"Reflectores"},
+{"id":"L-0001","n":"Combo limpieza del hogar concentrada (jabón líquido, cloro y desinfectante)","c":"","cat":"Limpieza","img":"img/L-0001.jpg","sub":"Combos","p":"Pack de 3 productos esenciales","u":["Combo"],"pr":3.2},
 {"id":"N-0001","n":"Luces lluvia","c":"","cat":"Navidad","img":"img/N-0001.jpg","sub":"Luces","p":"3 metros · multicolor, amarillo, blanco, azul, rojo, verde","pr":2.58},
 {"id":"N-0002","n":"Luces normales","c":"","cat":"Navidad","img":"img/N-0002.jpg","sub":"Luces","p":"9 metros · cable transparente y verde · multicolor, amarillo, blanco, azul, rojo, verde","pr":1.9},
 {"id":"N-0003","n":"Luces de estrella","c":"","cat":"Navidad","img":"img/N-0003.jpg","sub":"Luces","p":"3 metros · multicolor, amarillo, blanco","pr":7.2},

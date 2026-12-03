@@ -1,6 +1,6 @@
 # Navidad e Iluminación — Productos de Limpieza del Sur C.A.
 
-Catálogo solo con las secciones **Navidad** e **Iluminación y pilas**. Página estática (HTML + CSS + JS): se publica tal cual con GitHub Pages.
+Catálogo con **Limpieza**, **Navidad** e iluminación (**Iluminación y pilas**, **Reflectores**, **Recargables**), con la ventana emergente del combo de limpieza. Página estática (HTML + CSS + JS): se publica tal cual con GitHub Pages.
 
 - `index.html`, `styles.css`, `app.js` — la página (las mismas del catálogo completo).
 - `productos.js` — los productos de estas dos secciones, copiados del repositorio `limpieza-del-sur`.
